@@ -13,8 +13,5 @@ __pycache__/
 *.pyc
 *.db
 
-# Entregable generado
-*.zip
-
 # Script local para generar el .zip de entrega
 empaquetar.py

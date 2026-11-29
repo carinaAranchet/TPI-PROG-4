@@ -58,6 +58,12 @@ Copiar `backend/.env.example` como `backend/.env` y ajustar los valores:
 | `FRONTEND_ORIGIN` | Origen permitido por CORS (con credenciales) | `http://localhost:5173` |
 | `COOKIE_SECURE` | `true` solo en producción con HTTPS | `false` |
 
+**SECRET_KEY:** el valor de ejemplo sirve para probar en local. Para usar una clave propia, generarla con el siguiente comando y pegarla en `SECRET_KEY` del `.env`:
+
+```bash
+python -c "import secrets; print(secrets.token_hex(32))"
+```
+
 **PostgreSQL:** crear la base antes de ejecutar el seed, por ejemplo con `createdb -U postgres foodstore_db` o desde pgAdmin, y poner el usuario y la contraseña reales en `DATABASE_URL`.
 
 **SQLite (alternativa para desarrollo):** reemplazar la línea por `DATABASE_URL=sqlite:///./foodstore.db`. No hace falta instalar nada más.
