@@ -7,8 +7,8 @@ Aplicación web para un negocio de comidas: los clientes se registran, recorren 
 
 | | |
 |---|---|
-| 🔗 **Repositorio** | **⚠️ COMPLETAR: https://github.com/USUARIO/REPOSITORIO** |
-| 🎥 **Video de demostración** | **⚠️ COMPLETAR: link público (YouTube / Drive)** |
+| 🔗 **Repositorio** | **https://github.com/carinaAranchet/TPI-PROG-4.git** |
+| 🎥 **Video de demostración** | **https://drive.google.com/drive/folders/1IDosW3CHUHEUGUbbGhCwDE9dV20XWbGs?usp=drive_link** |
 
 ---
 
