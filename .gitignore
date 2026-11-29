@@ -1,0 +1,17 @@
+# Entornos y dependencias
+backend/.venv/
+backend/venv/
+frontend/node_modules/
+
+# Variables de entorno (se entregan solo los .env.example)
+.env
+**/.env
+
+# Builds, cachés y bases locales
+frontend/dist/
+__pycache__/
+*.pyc
+*.db
+
+# Entregable generado
+*.zip
